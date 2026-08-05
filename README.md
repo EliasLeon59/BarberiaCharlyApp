@@ -204,13 +204,35 @@ Crear un Pull Request hacia la rama `develop` y esperar la revisión antes del m
 
 ## Roadmap
 
-Funcionalidades consideradas para futuras versiones:
+La planeación y seguimiento del proyecto se realizó mediante un tablero de Trello, en el cual se organizaron las actividades de acuerdo con las diferentes etapas del desarrollo.
 
-- Sistema de notificaciones para clientes.
-- Recordatorios de citas mediante mensajes.
-- Gestión de servicios disponibles.
-- Control de historial de clientes.
-- Mejoras en la interfaz gráfica.
+El tablero puede consultarse en:
+
+[Trello - Sistema de Gestión de Citas Barbería Charly](https://trello.com/b/211BgAVc/sistema-de-gestion-de-citas-barberia-charly)
+
+Las listas utilizadas fueron:
+
+- **Backlog**
+  - Análisis y planificación del sistema.
+  - Diseño de la arquitectura de la solución.
+
+- **Beta – Desarrollo**
+  - Registro y autenticación de usuarios.
+  - Catálogo de servicios.
+  - Gestión de citas.
+  - Administración de servicios y horarios.
+
+- **GA – Versión final**
+  - Panel del personal.
+  - Documentación e implementación final.
+
+- **Pruebas**
+  - Validaciones del sistema.
+  - Pruebas funcionales del sistema.
+
+- **Futuras versiones**
+  - Integración de pagos en línea.
+  - Notificaciones mediante SMS o mensajería externa.
 
 ## Video de demostración
 
